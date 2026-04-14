@@ -1054,6 +1054,262 @@ public class TruthtableFunctionHelper : MonoBehaviour
                 lines.Add("     );");
                 lines.Add("");
                 break;
+            case 5:
+                lines.Add("     input wire[7:0] packed_bus,");
+                lines.Add("     output wire[1:0] out");
+                lines.Add("     );");
+                lines.Add("");
+                lines.Add("     reg [9:0] naive_bus;");
+                lines.Add("     always @* begin");
+                lines.Add("         case (packed_bus)");
+                lines.Add("             8'd0: naive_bus = 10'b0101010101;");
+                lines.Add("             8'd1: naive_bus = 10'b0101010111;");
+                lines.Add("             8'd2: naive_bus = 10'b0101010110;");
+                lines.Add("             8'd3: naive_bus = 10'b0101011101;");
+                lines.Add("             8'd4: naive_bus = 10'b0101011111;");
+                lines.Add("             8'd5: naive_bus = 10'b0101011110;");
+                lines.Add("             8'd6: naive_bus = 10'b0101011001;");
+                lines.Add("             8'd7: naive_bus = 10'b0101011011;");
+                lines.Add("             8'd8: naive_bus = 10'b0101011010;");
+                lines.Add("             8'd9: naive_bus = 10'b0101110101;");
+                lines.Add("             8'd10: naive_bus = 10'b0101110111;");
+                lines.Add("             8'd11: naive_bus = 10'b0101110110;");
+                lines.Add("             8'd12: naive_bus = 10'b0101111101;");
+                lines.Add("             8'd13: naive_bus = 10'b0101111111;");
+                lines.Add("             8'd14: naive_bus = 10'b0101111110;");
+                lines.Add("             8'd15: naive_bus = 10'b0101111001;");
+                lines.Add("             8'd16: naive_bus = 10'b0101111011;");
+                lines.Add("             8'd17: naive_bus = 10'b0101111010;");
+                lines.Add("             8'd18: naive_bus = 10'b0101100101;");
+                lines.Add("             8'd19: naive_bus = 10'b0101100111;");
+                lines.Add("             8'd20: naive_bus = 10'b0101100110;");
+                lines.Add("             8'd21: naive_bus = 10'b0101101101;");
+                lines.Add("             8'd22: naive_bus = 10'b0101101111;");
+                lines.Add("             8'd23: naive_bus = 10'b0101101110;");
+                lines.Add("             8'd24: naive_bus = 10'b0101101001;");
+                lines.Add("             8'd25: naive_bus = 10'b0101101011;");
+                lines.Add("             8'd26: naive_bus = 10'b0101101010;");
+                lines.Add("             8'd27: naive_bus = 10'b0111010101;");
+                lines.Add("             8'd28: naive_bus = 10'b0111010111;");
+                lines.Add("             8'd29: naive_bus = 10'b0111010110;");
+                lines.Add("             8'd30: naive_bus = 10'b0111011101;");
+                lines.Add("             8'd31: naive_bus = 10'b0111011111;");
+                lines.Add("             8'd32: naive_bus = 10'b0111011110;");
+                lines.Add("             8'd33: naive_bus = 10'b0111011001;");
+                lines.Add("             8'd34: naive_bus = 10'b0111011011;");
+                lines.Add("             8'd35: naive_bus = 10'b0111011010;");
+                lines.Add("             8'd36: naive_bus = 10'b0111110101;");
+                lines.Add("             8'd37: naive_bus = 10'b0111110111;");
+                lines.Add("             8'd38: naive_bus = 10'b0111110110;");
+                lines.Add("             8'd39: naive_bus = 10'b0111111101;");
+                lines.Add("             8'd40: naive_bus = 10'b0111111111;");
+                lines.Add("             8'd41: naive_bus = 10'b0111111110;");
+                lines.Add("             8'd42: naive_bus = 10'b0111111001;");
+                lines.Add("             8'd43: naive_bus = 10'b0111111011;");
+                lines.Add("             8'd44: naive_bus = 10'b0111111010;");
+                lines.Add("             8'd45: naive_bus = 10'b0111100101;");
+                lines.Add("             8'd46: naive_bus = 10'b0111100111;");
+                lines.Add("             8'd47: naive_bus = 10'b0111100110;");
+                lines.Add("             8'd48: naive_bus = 10'b0111101101;");
+                lines.Add("             8'd49: naive_bus = 10'b0111101111;");
+                lines.Add("             8'd50: naive_bus = 10'b0111101110;");
+                lines.Add("             8'd51: naive_bus = 10'b0111101001;");
+                lines.Add("             8'd52: naive_bus = 10'b0111101011;");
+                lines.Add("             8'd53: naive_bus = 10'b0111101010;");
+                lines.Add("             8'd54: naive_bus = 10'b0110010101;");
+                lines.Add("             8'd55: naive_bus = 10'b0110010111;");
+                lines.Add("             8'd56: naive_bus = 10'b0110010110;");
+                lines.Add("             8'd57: naive_bus = 10'b0110011101;");
+                lines.Add("             8'd58: naive_bus = 10'b0110011111;");
+                lines.Add("             8'd59: naive_bus = 10'b0110011110;");
+                lines.Add("             8'd60: naive_bus = 10'b0110011001;");
+                lines.Add("             8'd61: naive_bus = 10'b0110011011;");
+                lines.Add("             8'd62: naive_bus = 10'b0110011010;");
+                lines.Add("             8'd63: naive_bus = 10'b0110110101;");
+                lines.Add("             8'd64: naive_bus = 10'b0110110111;");
+                lines.Add("             8'd65: naive_bus = 10'b0110110110;");
+                lines.Add("             8'd66: naive_bus = 10'b0110111101;");
+                lines.Add("             8'd67: naive_bus = 10'b0110111111;");
+                lines.Add("             8'd68: naive_bus = 10'b0110111110;");
+                lines.Add("             8'd69: naive_bus = 10'b0110111001;");
+                lines.Add("             8'd70: naive_bus = 10'b0110111011;");
+                lines.Add("             8'd71: naive_bus = 10'b0110111010;");
+                lines.Add("             8'd72: naive_bus = 10'b0110100101;");
+                lines.Add("             8'd73: naive_bus = 10'b0110100111;");
+                lines.Add("             8'd74: naive_bus = 10'b0110100110;");
+                lines.Add("             8'd75: naive_bus = 10'b0110101101;");
+                lines.Add("             8'd76: naive_bus = 10'b0110101111;");
+                lines.Add("             8'd77: naive_bus = 10'b0110101110;");
+                lines.Add("             8'd78: naive_bus = 10'b0110101001;");
+                lines.Add("             8'd79: naive_bus = 10'b0110101011;");
+                lines.Add("             8'd80: naive_bus = 10'b0110101010;");
+                lines.Add("             8'd81: naive_bus = 10'b1101010101;");
+                lines.Add("             8'd82: naive_bus = 10'b1101010111;");
+                lines.Add("             8'd83: naive_bus = 10'b1101010110;");
+                lines.Add("             8'd84: naive_bus = 10'b1101011101;");
+                lines.Add("             8'd85: naive_bus = 10'b1101011111;");
+                lines.Add("             8'd86: naive_bus = 10'b1101011110;");
+                lines.Add("             8'd87: naive_bus = 10'b1101011001;");
+                lines.Add("             8'd88: naive_bus = 10'b1101011011;");
+                lines.Add("             8'd89: naive_bus = 10'b1101011010;");
+                lines.Add("             8'd90: naive_bus = 10'b1101110101;");
+                lines.Add("             8'd91: naive_bus = 10'b1101110111;");
+                lines.Add("             8'd92: naive_bus = 10'b1101110110;");
+                lines.Add("             8'd93: naive_bus = 10'b1101111101;");
+                lines.Add("             8'd94: naive_bus = 10'b1101111111;");
+                lines.Add("             8'd95: naive_bus = 10'b1101111110;");
+                lines.Add("             8'd96: naive_bus = 10'b1101111001;");
+                lines.Add("             8'd97: naive_bus = 10'b1101111011;");
+                lines.Add("             8'd98: naive_bus = 10'b1101111010;");
+                lines.Add("             8'd99: naive_bus = 10'b1101100101;");
+                lines.Add("             8'd100: naive_bus = 10'b1101100111;");
+                lines.Add("             8'd101: naive_bus = 10'b1101100110;");
+                lines.Add("             8'd102: naive_bus = 10'b1101101101;");
+                lines.Add("             8'd103: naive_bus = 10'b1101101111;");
+                lines.Add("             8'd104: naive_bus = 10'b1101101110;");
+                lines.Add("             8'd105: naive_bus = 10'b1101101001;");
+                lines.Add("             8'd106: naive_bus = 10'b1101101011;");
+                lines.Add("             8'd107: naive_bus = 10'b1101101010;");
+                lines.Add("             8'd108: naive_bus = 10'b1111010101;");
+                lines.Add("             8'd109: naive_bus = 10'b1111010111;");
+                lines.Add("             8'd110: naive_bus = 10'b1111010110;");
+                lines.Add("             8'd111: naive_bus = 10'b1111011101;");
+                lines.Add("             8'd112: naive_bus = 10'b1111011111;");
+                lines.Add("             8'd113: naive_bus = 10'b1111011110;");
+                lines.Add("             8'd114: naive_bus = 10'b1111011001;");
+                lines.Add("             8'd115: naive_bus = 10'b1111011011;");
+                lines.Add("             8'd116: naive_bus = 10'b1111011010;");
+                lines.Add("             8'd117: naive_bus = 10'b1111110101;");
+                lines.Add("             8'd118: naive_bus = 10'b1111110111;");
+                lines.Add("             8'd119: naive_bus = 10'b1111110110;");
+                lines.Add("             8'd120: naive_bus = 10'b1111111101;");
+                lines.Add("             8'd121: naive_bus = 10'b1111111111;");
+                lines.Add("             8'd122: naive_bus = 10'b1111111110;");
+                lines.Add("             8'd123: naive_bus = 10'b1111111001;");
+                lines.Add("             8'd124: naive_bus = 10'b1111111011;");
+                lines.Add("             8'd125: naive_bus = 10'b1111111010;");
+                lines.Add("             8'd126: naive_bus = 10'b1111100101;");
+                lines.Add("             8'd127: naive_bus = 10'b1111100111;");
+                lines.Add("             8'd128: naive_bus = 10'b1111100110;");
+                lines.Add("             8'd129: naive_bus = 10'b1111101101;");
+                lines.Add("             8'd130: naive_bus = 10'b1111101111;");
+                lines.Add("             8'd131: naive_bus = 10'b1111101110;");
+                lines.Add("             8'd132: naive_bus = 10'b1111101001;");
+                lines.Add("             8'd133: naive_bus = 10'b1111101011;");
+                lines.Add("             8'd134: naive_bus = 10'b1111101010;");
+                lines.Add("             8'd135: naive_bus = 10'b1110010101;");
+                lines.Add("             8'd136: naive_bus = 10'b1110010111;");
+                lines.Add("             8'd137: naive_bus = 10'b1110010110;");
+                lines.Add("             8'd138: naive_bus = 10'b1110011101;");
+                lines.Add("             8'd139: naive_bus = 10'b1110011111;");
+                lines.Add("             8'd140: naive_bus = 10'b1110011110;");
+                lines.Add("             8'd141: naive_bus = 10'b1110011001;");
+                lines.Add("             8'd142: naive_bus = 10'b1110011011;");
+                lines.Add("             8'd143: naive_bus = 10'b1110011010;");
+                lines.Add("             8'd144: naive_bus = 10'b1110110101;");
+                lines.Add("             8'd145: naive_bus = 10'b1110110111;");
+                lines.Add("             8'd146: naive_bus = 10'b1110110110;");
+                lines.Add("             8'd147: naive_bus = 10'b1110111101;");
+                lines.Add("             8'd148: naive_bus = 10'b1110111111;");
+                lines.Add("             8'd149: naive_bus = 10'b1110111110;");
+                lines.Add("             8'd150: naive_bus = 10'b1110111001;");
+                lines.Add("             8'd151: naive_bus = 10'b1110111011;");
+                lines.Add("             8'd152: naive_bus = 10'b1110111010;");
+                lines.Add("             8'd153: naive_bus = 10'b1110100101;");
+                lines.Add("             8'd154: naive_bus = 10'b1110100111;");
+                lines.Add("             8'd155: naive_bus = 10'b1110100110;");
+                lines.Add("             8'd156: naive_bus = 10'b1110101101;");
+                lines.Add("             8'd157: naive_bus = 10'b1110101111;");
+                lines.Add("             8'd158: naive_bus = 10'b1110101110;");
+                lines.Add("             8'd159: naive_bus = 10'b1110101001;");
+                lines.Add("             8'd160: naive_bus = 10'b1110101011;");
+                lines.Add("             8'd161: naive_bus = 10'b1110101010;");
+                lines.Add("             8'd162: naive_bus = 10'b1001010101;");
+                lines.Add("             8'd163: naive_bus = 10'b1001010111;");
+                lines.Add("             8'd164: naive_bus = 10'b1001010110;");
+                lines.Add("             8'd165: naive_bus = 10'b1001011101;");
+                lines.Add("             8'd166: naive_bus = 10'b1001011111;");
+                lines.Add("             8'd167: naive_bus = 10'b1001011110;");
+                lines.Add("             8'd168: naive_bus = 10'b1001011001;");
+                lines.Add("             8'd169: naive_bus = 10'b1001011011;");
+                lines.Add("             8'd170: naive_bus = 10'b1001011010;");
+                lines.Add("             8'd171: naive_bus = 10'b1001110101;");
+                lines.Add("             8'd172: naive_bus = 10'b1001110111;");
+                lines.Add("             8'd173: naive_bus = 10'b1001110110;");
+                lines.Add("             8'd174: naive_bus = 10'b1001111101;");
+                lines.Add("             8'd175: naive_bus = 10'b1001111111;");
+                lines.Add("             8'd176: naive_bus = 10'b1001111110;");
+                lines.Add("             8'd177: naive_bus = 10'b1001111001;");
+                lines.Add("             8'd178: naive_bus = 10'b1001111011;");
+                lines.Add("             8'd179: naive_bus = 10'b1001111010;");
+                lines.Add("             8'd180: naive_bus = 10'b1001100101;");
+                lines.Add("             8'd181: naive_bus = 10'b1001100111;");
+                lines.Add("             8'd182: naive_bus = 10'b1001100110;");
+                lines.Add("             8'd183: naive_bus = 10'b1001101101;");
+                lines.Add("             8'd184: naive_bus = 10'b1001101111;");
+                lines.Add("             8'd185: naive_bus = 10'b1001101110;");
+                lines.Add("             8'd186: naive_bus = 10'b1001101001;");
+                lines.Add("             8'd187: naive_bus = 10'b1001101011;");
+                lines.Add("             8'd188: naive_bus = 10'b1001101010;");
+                lines.Add("             8'd189: naive_bus = 10'b1011010101;");
+                lines.Add("             8'd190: naive_bus = 10'b1011010111;");
+                lines.Add("             8'd191: naive_bus = 10'b1011010110;");
+                lines.Add("             8'd192: naive_bus = 10'b1011011101;");
+                lines.Add("             8'd193: naive_bus = 10'b1011011111;");
+                lines.Add("             8'd194: naive_bus = 10'b1011011110;");
+                lines.Add("             8'd195: naive_bus = 10'b1011011001;");
+                lines.Add("             8'd196: naive_bus = 10'b1011011011;");
+                lines.Add("             8'd197: naive_bus = 10'b1011011010;");
+                lines.Add("             8'd198: naive_bus = 10'b1011110101;");
+                lines.Add("             8'd199: naive_bus = 10'b1011110111;");
+                lines.Add("             8'd200: naive_bus = 10'b1011110110;");
+                lines.Add("             8'd201: naive_bus = 10'b1011111101;");
+                lines.Add("             8'd202: naive_bus = 10'b1011111111;");
+                lines.Add("             8'd203: naive_bus = 10'b1011111110;");
+                lines.Add("             8'd204: naive_bus = 10'b1011111001;");
+                lines.Add("             8'd205: naive_bus = 10'b1011111011;");
+                lines.Add("             8'd206: naive_bus = 10'b1011111010;");
+                lines.Add("             8'd207: naive_bus = 10'b1011100101;");
+                lines.Add("             8'd208: naive_bus = 10'b1011100111;");
+                lines.Add("             8'd209: naive_bus = 10'b1011100110;");
+                lines.Add("             8'd210: naive_bus = 10'b1011101101;");
+                lines.Add("             8'd211: naive_bus = 10'b1011101111;");
+                lines.Add("             8'd212: naive_bus = 10'b1011101110;");
+                lines.Add("             8'd213: naive_bus = 10'b1011101001;");
+                lines.Add("             8'd214: naive_bus = 10'b1011101011;");
+                lines.Add("             8'd215: naive_bus = 10'b1011101010;");
+                lines.Add("             8'd216: naive_bus = 10'b1010010101;");
+                lines.Add("             8'd217: naive_bus = 10'b1010010111;");
+                lines.Add("             8'd218: naive_bus = 10'b1010010110;");
+                lines.Add("             8'd219: naive_bus = 10'b1010011101;");
+                lines.Add("             8'd220: naive_bus = 10'b1010011111;");
+                lines.Add("             8'd221: naive_bus = 10'b1010011110;");
+                lines.Add("             8'd222: naive_bus = 10'b1010011001;");
+                lines.Add("             8'd223: naive_bus = 10'b1010011011;");
+                lines.Add("             8'd224: naive_bus = 10'b1010011010;");
+                lines.Add("             8'd225: naive_bus = 10'b1010110101;");
+                lines.Add("             8'd226: naive_bus = 10'b1010110111;");
+                lines.Add("             8'd227: naive_bus = 10'b1010110110;");
+                lines.Add("             8'd228: naive_bus = 10'b1010111101;");
+                lines.Add("             8'd229: naive_bus = 10'b1010111111;");
+                lines.Add("             8'd230: naive_bus = 10'b1010111110;");
+                lines.Add("             8'd231: naive_bus = 10'b1010111001;");
+                lines.Add("             8'd232: naive_bus = 10'b1010111011;");
+                lines.Add("             8'd233: naive_bus = 10'b1010111010;");
+                lines.Add("             8'd234: naive_bus = 10'b1010100101;");
+                lines.Add("             8'd235: naive_bus = 10'b1010100111;");
+                lines.Add("             8'd236: naive_bus = 10'b1010100110;");
+                lines.Add("             8'd237: naive_bus = 10'b1010101101;");
+                lines.Add("             8'd238: naive_bus = 10'b1010101111;");
+                lines.Add("             8'd239: naive_bus = 10'b1010101110;");
+                lines.Add("             8'd240: naive_bus = 10'b1010101001;");
+                lines.Add("             8'd241: naive_bus = 10'b1010101011;");
+                lines.Add("             8'd242: naive_bus = 10'b1010101010;");
+                lines.Add("             default: naive_bus = 10'b1111111111;");
+                lines.Add("         endcase");
+                lines.Add("     end");
+                break;
+
         }
 
         //convert TT to SumOfProduct form
@@ -1221,6 +1477,29 @@ public class TruthtableFunctionHelper : MonoBehaviour
                 }
                 SumOfProduct.Add("     2'b11;"); //add the logical zero ('11')state as default case. '00' is not possible
                 break;
+            case 5:
+                for (int inputE = 0; inputE < 3; inputE++) 
+                {
+                for (int inputD = 0; inputD < 3; inputD++) 
+                {
+                for (int inputC = 0; inputC < 3; inputC++) 
+                {
+                    for (int inputB = 0; inputB < 3; inputB++)
+                    {
+                        for (int inputA = 0; inputA < 3; inputA++)
+                        {
+                            if (optimizedTT[cellIndex] != 1)
+                                SumOfProduct.Add("    (naive_bus == 10'b" + TerToBet(inputE) + TerToBet(inputD) + TerToBet(inputC) + TerToBet(inputB) + TerToBet(inputA) + ") ? 2'b" + TerToBet(optimizedTT[cellIndex]) + " :");
+
+                            cellIndex++;
+                        }
+                    }
+                }
+                }
+                }
+                SumOfProduct.Add("     2'b11;");
+                break;
+
         }
 
         return SumOfProduct.ToArray();
