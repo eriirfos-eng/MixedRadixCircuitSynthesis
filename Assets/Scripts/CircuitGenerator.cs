@@ -404,6 +404,12 @@ public class CircuitGenerator : MonoBehaviour
                             radixLookup.Add("1_" + id, radixDropdown.options[radixDropdown.value].text);
                             radixLookup.Add("2_" + id, radixDropdown.options[radixDropdown.value].text);
                             break;
+                        default:
+                            for (int i = 0; i < c.InputNodes.Count; i++)
+                            {
+                                verilines.Add(".port" + i + "(" + c.InputNodes[i].Net + "),");
+                            }
+                            break;
                         case 3:
                             radixLookup.Add("0_" + id, radixDropdown.options[radixDropdown.value].text);
                             radixLookup.Add("1_" + id, radixDropdown.options[radixDropdown.value].text);
@@ -1426,6 +1432,12 @@ public class CircuitGenerator : MonoBehaviour
                                 if (c.InputNodes[i].Port == "0")
                                     verilines.Add(".portA(" + c.InputNodes[i].Net + "),");
                             }   
+                            break;
+                        default:
+                            for (int i = 0; i < c.InputNodes.Count; i++)
+                            {
+                                verilines.Add(".port" + i + "(" + c.InputNodes[i].Net + "),");
+                            }
                             break;
                         case 3:
                             for (int i = 0; i < c.InputNodes.Count; i++)
