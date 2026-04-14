@@ -1332,6 +1332,11 @@ public class TruthtableFunctionHelper : MonoBehaviour
         int cellIndex = 0;
         switch (arity)
         {
+            default:
+                lines.Add("     input wire[1:0] portA,");
+                lines.Add("     output wire[1:0] out");
+                lines.Add("     );");
+                break;
             case 1:
                 for (int inputA = 0; inputA < 2; inputA++)
                 {
@@ -1393,6 +1398,11 @@ public class TruthtableFunctionHelper : MonoBehaviour
         //based on arity we have 1, 2, 3 input
         switch (arity)
         {
+            default:
+                lines.Add("     input wire[1:0] portA,");
+                lines.Add("     output wire[1:0] out");
+                lines.Add("     );");
+                break;
             case 1:
                 lines.Add("     input wire[1:0] portA,");
                 lines.Add("     output wire[1:0] out");
@@ -1436,6 +1446,11 @@ public class TruthtableFunctionHelper : MonoBehaviour
         int cellIndex = 0;
         switch (arity)
         {
+            default:
+                lines.Add("     input wire[1:0] portA,");
+                lines.Add("     output wire[1:0] out");
+                lines.Add("     );");
+                break;
             case 1:
                 for (int inputA = 0; inputA < 3; inputA++)
                 {
